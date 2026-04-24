@@ -1,0 +1,468 @@
+@import url('https://fonts.googleapis.com/css2?family=Carrois+Gothic+SC&family=DM+Serif+Display:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-repeat: no-repeat;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+body {
+    background-color: #FFF1F1;
+
+}
+
+/* navbar start */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 20px auto;
+
+}
+
+.nav-menu {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    font-size: 20px;
+}
+
+.nav-input-div {
+    position: relative;
+
+}
+
+.nav-input {
+
+    border-radius: 20px;
+    padding: 6px;
+}
+
+.search-icon {
+    position: absolute;
+    top: 9px;
+    right: 15px;
+}
+
+/* navbar end */
+main {
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* hero section start */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 40px;
+}
+
+.hero-heading {
+    font-size: 72px;
+}
+
+.hero-section-img {
+    width: 538px;
+    height: 440px;
+    margin-top: 40px;
+}
+
+.shop-now-btn1 {
+    font-size: 16px;
+    padding: 8px 30px;
+    border-radius: 30px;
+    background-color: transparent;
+    margin: 40px auto;
+    display: block;
+}
+
+/* hero section end */
+
+/* color layout start */
+.color-layout {
+    justify-items: end;
+    margin: 120px auto;
+}
+
+.color1 {
+    background-color: #FEBE27;
+    color: transparent;
+    margin-left: 50%;
+    justify-content: center;
+    width: 50%;
+    height: 35.32px;
+}
+
+.color2 {
+    background-color: #FE682F;
+    color: transparent;
+    margin-left: 40%;
+    justify-content: center;
+    width: 62.5%;
+    height: 35.32px;
+}
+
+.color3 {
+    background-color: #F52C39;
+    color: transparent;
+    margin-left: 36.5%;
+    justify-content: center;
+    width: 75%;
+    height: 35.32px;
+}
+
+.color4 {
+    background-color: #D12468;
+    color: transparent;
+    margin-left: 25%;
+    justify-content: center;
+    width: 87.5%;
+    height: 35.32px;
+}
+
+.color5 {
+    background-color: #6F0964;
+    color: transparent;
+    margin-left: 12.5%;
+    justify-content: center;
+    width: 100%;
+    height: 35.32px;
+}
+
+/* color layout end */
+/* features work section start */
+.featured-book-heading {
+    text-align: center;
+    font-size: 96px;
+    margin-bottom: 90px;
+}
+
+.featured-books-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+.books {
+    height: 459px;
+    width: 424px;
+}
+
+.book-image {
+    height: 300px;
+    width: 400px;
+}
+
+.book-title {
+    color: #000000d0;
+}
+
+.book-price {
+    color: #000000d0;
+}
+
+.shop-now-btn2 {
+    font-size: 16px;
+    padding: 8px 30px;
+    border-radius: 30px;
+    background-color: transparent;
+    margin: 20px auto;
+    display: block;
+}
+
+/* features work section end*/
+/* book club meetup start */
+.book-meetup-parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 80px auto;
+    gap: 20px;
+}
+
+.book-club-content {
+    display: flex;
+    flex-direction: column;
+    gap: 65px;
+    width: 45%;
+}
+
+.book-club-heading {
+    font-size: 72px;
+}
+
+.book-club-state {
+    display: flex;
+    justify-content: start;
+    margin-right: 20px;
+    gap: 30px;
+}
+
+.join-btn {
+    width: 442px;
+    height: 117px;
+    padding-right: 80px;
+    background-color: white;
+    font-size: 36px;
+    position: relative;
+}
+
+.join-btn-icon {
+    position: absolute;
+    background-color: black;
+    color: white;
+    padding: 40px;
+    right: 0px;
+    bottom: 0px;
+}
+
+.book-club-images {
+    display: flex;
+    gap: 16px;
+    width: 55%;
+}
+
+.book-club-image1 {
+    width: 160px;
+    height: 656px;
+    margin-top: 60px;
+}
+
+.book-club-image2 {
+    width: 160px;
+    height: 656px;
+    margin-top: 170px;
+}
+
+.book-club-image3 {
+    width: 160px;
+    height: 656px;
+    margin-bottom: 130px;
+}
+
+.book-club-image4 {
+    width: 160px;
+    height: 656px;
+    margin-top: 150px;
+}
+
+/* book club meetup end */
+
+
+/* Browse Generes start */
+.browse-generes-heading {
+    font-size: 96px;
+    text-align: center;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.saparate {
+    background-color: black;
+    height: 1px;
+    width: 90%;
+    margin: 60px auto;
+
+}
+
+.browse-parent-container {
+    justify-content: space-between;
+    display: flex;
+    width: 90%;
+    margin: 60px auto;
+    gap: 20px;
+
+
+}
+
+.browse-sidebar-list {
+    display: flex;
+    flex-direction: column;
+    gap: 37px;
+}
+
+.sidebar-list-heading {
+    font-size: 24px;
+    font-weight: 800;
+
+
+}
+
+.sidebar-list {
+    display: flex;
+    flex-direction: column;
+    gap: 37px;
+    font-size: 24px;
+    list-style: none;
+    font-weight: 400;
+}
+
+.sidebar-image {
+    height: 216px;
+    width: 374px;
+    margin-top: 90px;
+}
+
+.browse-images-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+}
+
+.browse-image-subcontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.browse-image1 {
+    height: 408px;
+    width: 351px;
+}
+
+.browse-image2 {
+    height: 408px;
+    width: 351px;
+}
+
+.browse-image3 {
+    height: 408px;
+    width: 351px;
+}
+
+.browse-image4 {
+    height: 408px;
+    width: 351px;
+}
+
+.browse-book-name-heading {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.browse-book-writer {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.browse-book-price {
+    font-size: 24px;
+    color: #E3CD82;
+}
+
+/* Browse Generes end */
+/* online book fair start */
+
+.online-book-fair-container {
+    background-color: #FEBE27;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    width: 90%;
+    margin: 30px auto;
+    padding: 30px 10px;
+    gap: 40px;
+}
+
+.book-fair-image1 {
+    height: 342px;
+    width: 264px;
+    padding-bottom: 30px;
+}
+
+.book-fair-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 40px;
+}
+
+.book-fair-heading {
+    font-size: 72px;
+    line-height: 65px;
+    text-align: center;
+}
+
+.book-fair-paragraph {
+    font-size: 24px;
+    line-height: 24px;
+}
+
+.book-fair-image2 {
+    height: 342px;
+    width: 264px;
+    padding-top: 30px;
+}
+
+
+
+/* online book fair end */
+
+/* footer start */
+footer {
+    background-color: black;
+
+}
+
+.footer {
+    height: 297px;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 80px;
+    width: 81%;
+    margin: 30px auto;
+    padding: 30px;
+}
+.footer-heading{
+    font-size: 36px;
+}
+
+.footer-state {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-list {
+    font-size: 24px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.icon {
+    color: white;
+    height: 26.25px;
+    width: 26.25px;
+}
+.saparate1{
+    background-color: white;
+    height: 1px;
+    width: 80%;
+    margin: 60px auto;
+
+
+}
+.rafsan{
+    color: white;
+    text-align: center;
+    align-items: center;
+    
+    padding-bottom: 30px;
+}
+
+/* footer end */
